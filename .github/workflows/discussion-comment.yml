@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - id: command
-        uses: knowledge-work/command-action@v2.4.0
+        uses: knowledge-work/command-action@v2.4.1
         with:
           command: 'test'
 
